@@ -1,0 +1,4 @@
+<server>
+	<script src="client_Hud.nut" type="client" />
+	<script src="server_Hud.nut" type="server" />
+</server>

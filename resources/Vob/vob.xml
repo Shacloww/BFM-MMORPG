@@ -1,0 +1,4 @@
+<server>
+	<script src="client_Vob.nut" type="client" />
+	<script src="server_Vob.nut" type="server" />
+</server>

@@ -1,0 +1,7 @@
+<server>
+	<script src="math.nut" type="client" />
+	<script src="math.nut" type="server" />
+
+	<script src="Vector3.nut" type="client" />
+	<script src="Vector3.nut" type="server" />
+</server>

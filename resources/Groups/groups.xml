@@ -1,0 +1,4 @@
+<server>
+	<script src="client_Groups.nut" type="client" />
+	<script src="server_Groups.nut" type="server" />
+</server>

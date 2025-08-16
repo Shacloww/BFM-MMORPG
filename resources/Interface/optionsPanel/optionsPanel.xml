@@ -1,0 +1,4 @@
+<server>
+		<script src="client_OptionsPanel.nut" type="client" />
+		<script src="server_OptionsPanel.nut" type="server" />
+</server>

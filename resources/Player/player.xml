@@ -1,0 +1,14 @@
+<server>
+	<!--Player sctructure-->
+	<script src="server-scripts/playerStructure.nut" type="server" />
+	<script src="server-scripts/playerController.nut" type="server" />
+	<script src="server-scripts/playerExperience.nut" type="server" />
+	<script src="server-scripts/deathManager.nut" type="server" />
+	<script src="server-scripts/playerLoot.nut" type="server" />
+	<script src="server-scripts/playerUidCharacter.nut" type="server" />
+	<script src="server-scripts/playerDagger.nut" type="server" />
+	<script src="client-scripts/playerStructure.nut" type="client" />
+	<script src="client-scripts/playerController.nut" type="client" />
+	<script src="client-scripts/teleportManager.nut" type="client" />
+	<script src="client-scripts/deathManager.nut" type="client" />
+</server>

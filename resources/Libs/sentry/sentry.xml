@@ -1,0 +1,4 @@
+<server>
+	<!-- Client side -->
+	<module src="sq_sentry.x64.so" type="server"/>
+</server>

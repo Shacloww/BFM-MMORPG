@@ -1,0 +1,4 @@
+<server>
+    <script src="client_TradePanel.nut" type="client"/>
+    <script src="server_TradePanel.nut" type="server"/>
+</server>

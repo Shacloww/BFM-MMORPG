@@ -1,0 +1,5 @@
+<server>
+	<script src="client/Inventory_logic.nut" type="client" />
+	<script src="client/Inventory_other.nut" type="client" />
+	<script src="server/Inventory_logic.nut" type="server" />
+</server>

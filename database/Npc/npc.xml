@@ -1,0 +1,7 @@
+<server>
+	<script src="languague.nut" type="shared" />
+	<!-- NPC -->
+	<script src="Interaction_Npc.nut" type="shared" />
+	<script src="houseaction.nut" type="shared" />
+
+</server>

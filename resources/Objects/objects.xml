@@ -1,0 +1,8 @@
+<server>
+
+		<script src="shared-scripts/base.nut" type="shared" />
+		<script src="server-scripts/base.nut" type="server" />
+		<script src="server-scripts/interact/base.nut" type="server" />
+		<script src="client-scripts/interact/base.nut" type="client" />
+
+</server>

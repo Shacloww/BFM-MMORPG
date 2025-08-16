@@ -1,0 +1,6 @@
+<server>
+    <script src="shared-scripts/base.nut" type="shared" />
+    <script src="server-scripts/base.nut" type="server" />
+    <script src="client-scripts/base.nut" type="client" />
+    <script src="../../database/Skills/Main_Skills.nut" type="shared" />
+</server>

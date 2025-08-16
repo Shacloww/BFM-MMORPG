@@ -1,0 +1,20 @@
+<server>
+	<import src="tutorialPanel/tutorialpanel.xml"/>
+	<import src="head/head.xml"/>
+	<import src="hud/hud.xml"/>
+	<import src="generalPanel/general.xml"/>
+	<import src="rankingPanel/ranking.xml"/>
+	<import src="help/help.xml"/>
+	<import src="loginPanel/loginPanel.xml"/>
+	<import src="lobbyPanel/lobbyPanel.xml"/>
+	<import src="escapePanel/escapePanel.xml"/>
+	<import src="optionsPanel/optionsPanel.xml"/>
+	<script src="chatPanel/client_Chat.nut" type="client"/>
+	<script src="chatPanel/server_Chat.nut" type="server"/>
+	<script src="hotkeys/client_Hotkeys.nut" type="client"/>
+	<import src="map/map.xml"/>
+	<import src="tradePanel/tradePanel.xml"/>
+	<import src="deathPanel/deathPanel.xml"/>
+	<import src="globalPanel/globalPanel.xml"/>
+	<import src="actionPanel/actionPanel.xml"/>
+</server>

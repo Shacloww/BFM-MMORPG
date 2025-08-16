@@ -1,0 +1,5 @@
+<server>
+	<!--Main-->
+	<script src="client_Main.nut" type="client" />
+	<script src="server_Main.nut" type="server" />
+</server>

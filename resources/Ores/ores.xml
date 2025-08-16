@@ -1,0 +1,6 @@
+<server>
+	<script src="shared_Ores.nut" type="shared" />
+	<script src="../../database/Ores.nut" type="shared" />
+	<script src="client_Ores.nut" type="client" />
+	<script src="server_Ores.nut" type="server" />
+</server>

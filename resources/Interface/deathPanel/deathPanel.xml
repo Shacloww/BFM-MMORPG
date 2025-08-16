@@ -1,0 +1,6 @@
+<server>
+	<!-- Client side -->
+	<script src="client_DeathPanel.nut" type="client" />
+	<!-- Server side -->
+	<script src="server_DeathPanel.nut" type="server" />
+</server>

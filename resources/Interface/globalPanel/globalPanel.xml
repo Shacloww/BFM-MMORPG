@@ -1,0 +1,5 @@
+<server>
+	<script src="types_GlobalPanel.nut" type="shared"/>
+    <script src="client_GlobalPanel.nut" type="client"/>
+    <script src="server_GlobalPanel.nut" type="server"/>
+</server>

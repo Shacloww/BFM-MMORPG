@@ -1,0 +1,4 @@
+<server>
+	<script src="server-scripts/base.nut" type="server"/>
+	<script src="client-scripts/base.nut" type="client"/>
+</server>

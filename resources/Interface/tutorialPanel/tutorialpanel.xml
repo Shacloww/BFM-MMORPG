@@ -1,0 +1,4 @@
+<server>
+	<script src="translate.nut" type="shared"/>
+	<script src="client-scripts/base.nut" type="client"/>
+</server>

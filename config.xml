@@ -1,0 +1,52 @@
+<server>
+	<config public="false" host_name="Battle for Myrtana BETA" max_slots="512" port="22493" rcon_pass="dshgweuithgweui" />
+	<!-- 22493 -->
+	
+	<master url="http://api.gothic-online.com.pl" />
+	<version build=0 />
+	<world name="V11X.ZEN" />
+	<description>
+	<![CDATA[
+		<font style="font-family: Georgia, serif;color:#ff7f08;font-size:20px;">Battle for Myrtana</font><hr/><br><br><br>Mode: <font style="color: #ffdd00">MMORPG</font><br>Version: <font style="color: #ffdd00">2.0 pre alpha </font><br>Community: <a style="color: #ffdd00 !important;" href="https://discord.gg/cGBexSBkbh">Discord</a><br><br><br><hr/>
+	]]>
+	</description> 
+
+	<resource vdf="BFM_MENU.VDF" />
+	<resource vdf="BFM_Soundtrack.vdf" />
+	<resource vdf="BFM_AP.VDF" />
+	<resource vdf="BFM_MISC.VDF" />
+	<resource vdf="BFM_ZAKON_ARMOR.VDF" />
+	<resource vdf="BFM_SCRIPTS.VDF" />
+	<resource vdf="BFM_WEAPONS.VDF" />
+	<resource vdf="BFM_HUMAN_MOBIS.VDF" />
+	<resource vdf="BFM_WORLD_CORE.VDF" />
+	<resource vdf="BFM_WORLDS.VDF" />
+	<resource vdf="BFM_HUMAN.VDF" />
+	<resource vdf="BFM_PFX.vdf" />
+    <resource vdf="BFM_PATCH_1.VDF" />
+	 <resource vdf="BFM_LOGO.VDF" />
+	 <resource vdf="TEXTURY_01.VDF" />
+	  <resource vdf="TEXTURY_02.VDF" />
+	   <resource vdf="TEXTURY_03.VDF" />
+	  <resource vdf="BFM_BODY.VDF" />
+
+	<module src="ArmorParts.dll" type="client" />
+	<!--<module src="FreeAim.dll" type="client" />-->
+	
+	<downloader>
+		<group>BattleForMyrtana</group> 
+	</downloader>	
+	
+	<!-- BattleForMyrtana --> 
+	<module src="LocalStorage.dll" type="client"/>
+	<import src="resources/resources.xml" />
+	<import src="database/Quests/quests.xml" />
+
+
+	<data src="data.xml" />
+	<mds src="mds.xml" />
+		<!--<debug>true</debug>-->
+	<wayfile map="NEWWORLD" src="waypoints/newworld.xml" />
+	<wayfile map="OLDWORLD" src="waypoints/oldworld.xml" />
+	<wayfile map="ADDONWORLD" src="waypoints/addonworld.xml" />
+</server>

@@ -1,0 +1,8 @@
+<server>
+	<!-- Shared side -->
+	<script src="shared_SideEffect.nut" type="shared" />
+	<!-- Client side -->
+	<script src="client_Food.nut" type="client" />
+	<!-- Server side -->
+	<script src="server_Food.nut" type="server" />
+</server>

@@ -1,0 +1,19 @@
+<server>
+		<script src="client-scripts/camera.nut" type="client" />
+	
+
+		<script src="client-scripts/trade.nut" type="client"/>
+		<script src="client-scripts/learn.nut" type="client"/>
+		<script src="client-scripts/crafting.nut" type="client"/>
+		<script src="client-scripts/talk.nut" type="client"/>
+		<script src="client-scripts/storage.nut" type="client"/>
+		<script src="client-scripts/expand.nut" type="client"/>
+		<script src="client-scripts/teleport.nut" type="client"/>
+		<script src="client-scripts/auction.nut" type="client"/>
+		
+		<script src="server-scripts/storage.nut" type="server"/>
+		<script src="server-scripts/auction.nut" type="server"/>
+		
+		<script src="client-scripts/dialog.nut" type="client" />
+		<script src="server-scripts/dialog.nut" type="server" />
+</server>

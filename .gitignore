@@ -1,0 +1,17 @@
+# Directories
+
+/.sentry-native/
+/cache/
+
+# Files
+
+/start
+
+*.dll
+*.so
+*.exe
+
+*.log
+*.txt
+
+*.vdf

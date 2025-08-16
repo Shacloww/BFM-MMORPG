@@ -1,0 +1,4 @@
+<server>
+	<script src="server_TaskLog.nut" type="server" />
+	<script src="client_TaskLog.nut" type="client" />
+</server>

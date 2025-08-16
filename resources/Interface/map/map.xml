@@ -1,0 +1,7 @@
+<server>
+	<!--Player sctructure-->
+	<script src="shared_Map.nut" type="shared" />
+	<script src="../../../database/Blips.nut" type="client" />
+	<script src="server_Map.nut" type="server" />
+	<script src="client_Map.nut" type="client" />
+</server>

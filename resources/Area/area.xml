@@ -1,0 +1,6 @@
+<server>
+	<!-- shared side -->
+	<script src="areaManager.nut" type="shared" />
+	<script src="../../database/Areas.nut" type="shared" />
+	<script src="../../database/PlacesTeleport.nut" type="shared" />
+</server>

@@ -1,0 +1,11 @@
+<server>
+	<!-- Client side -->
+	<script src="myvirtualbutton.nut" type="client" />
+	<script src="mybutton.nut" type="client" />
+	<script src="mybutton2.nut" type="client" />
+	<script src="myinput.nut" type="client" />
+	<script src="mystripe.nut" type="client" />
+	<script src="mytext.nut" type="client" />
+	<script src="myitem.nut" type="client" />
+	<script src="mybar.nut" type="client" />
+</server>

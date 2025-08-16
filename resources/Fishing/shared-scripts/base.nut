@@ -1,0 +1,19 @@
+/*
+
+	Developed by Retrok (SHARED)
+
+*/
+
+enum FishingStatus{
+	ROD_TAKEN,
+	ROD_BAIT,
+	ROD_PULLING,
+	ROD_FAILED,
+	ROD_PREPAREBAIT,
+	//
+	FISH_FIGHT,
+	FISH_EATBAIT,
+	FISH_INHOOK,
+	FISH_ESCAPE,
+	FISH_CAUGHT,
+}

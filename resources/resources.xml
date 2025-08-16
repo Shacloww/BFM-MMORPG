@@ -1,0 +1,84 @@
+<server>
+	<!--Enums-->
+    <script src="enums.nut" type="shared" />
+	<!--HeightObject-->
+    <script src="../database/Object_Height.nut" type="shared" />
+	<script src="Player/shared-scripts/LevelCore.nut" type="shared" />
+    <script src="../database/Levels.nut" type="server" />
+	<!--Lang-->
+	<import src="Lang/lang.xml" />
+	<!--Validator gui -->
+	<import src="Interface/guiValidate/guivalidate.xml" />
+	<!--Item list -->
+    <script src="Items/items.nut" type="shared" />
+    <script src="../database/Other_Items.nut" type="shared" />
+	<import src="../database/Items/cfglist.xml" />
+	<!--Armorparts-->
+	<import src="ArmorParts/armor-parts.xml" />
+	<!--Ungrup-->
+	<script src="../database/Main_Config.nut" type="shared" />	
+	<!--MySQL-->
+	<module src="Libs/mySQL/MySQL.so" type="server"/>
+	<script src="Libs/mySQL/mySQL.nut" type="server" />	
+	<!--Damage-->
+	<import src="Damage/dmg.xml" />
+	<!--Food-->
+	<import src="Food/food.xml" />
+	<!--Area-->
+	<import src="Area/area.xml" />
+	<!--Libs-->
+	<import src="Libs/libs.xml" />
+	<!--Area manage-->
+	<script src="Area/worldManager.nut" type="shared" />
+	<script src="../database/WorldList.nut" type="shared" />
+	<script src="../database/SpawnPoints.nut" type="shared" />
+	<script src="../database/Whitelist.nut" type="server" />	
+	<!--Interface-->
+	<import src="Interface/interface.xml" />
+	<!--Main-->
+	<import src="Main/main.xml" />
+	<!--Player-->
+	<import src="Player/player.xml" />
+	<!--Ores-->
+	<import src="Ores/ores.xml" />	
+	<!--Creatures-->
+	<import src="Creatures/creatures.xml" />
+	<import src="Mounts/mounts.xml" />
+	<!--ItemGround-->
+	<script src="ItemGround/server_ItemGround.nut" type="server" />
+	<script src="ItemGround/client_ItemGround.nut" type="client" />
+	<!--Vobsync-->
+	<import src="Vob/vob.xml" />
+	<import src="Objects/objects.xml" />
+	<!--Inventory-->
+	<import src="Inventory/inventory.xml" />
+	<!--Statistics-->
+	<import src="Statistics/statistics.xml" />
+	<!--Zones-->
+	<import src="Editor/editor.xml" />
+	<!--Tasklog-->
+	<import src="Tasklog/tasklog.xml" />	
+	<!--Quests-->
+	<import src="Quests/quests.xml" />
+	<!--Groups-->
+	<import src="Groups/groups.xml" />	
+	<!--Factions-->
+	<import src="Skills/skills.xml" />	
+	<!--Factions-->
+	<import src="Faction/faction.xml" />
+	<!--Fishing-->
+	<import src="Fishing/fishing.xml" />		
+	<!--worldbuilder-->
+	<import src="WorldBuilder/worldbuilder.xml" />	
+	<!--PlacesTeleport-->
+	<import src="PlacesTeleport/placesteleport.xml" />	
+	<!--AntyCheat-->
+	<import src="AntyCheat/antycheat.xml" />	
+	<!--AntyCheat-->
+	<import src="Headquarters/headquarters.xml" />
+	<!--AntyCheat-->
+	<import src="Duels/duels.xml" />	
+	<!--Admin-->
+	<import src="Admin/admin.xml" />
+</server>
+

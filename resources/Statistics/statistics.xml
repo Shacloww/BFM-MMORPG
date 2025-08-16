@@ -1,0 +1,6 @@
+<server>
+	<!-- Client side -->
+	<script src="client_Statistics.nut" type="client" />
+	<!-- Server side -->
+	<script src="server_Statistics.nut" type="server" />
+</server>

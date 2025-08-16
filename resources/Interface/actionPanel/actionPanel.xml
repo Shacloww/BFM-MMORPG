@@ -1,0 +1,6 @@
+<server>
+	<!-- Client side -->
+	<script src="client_ActionPanel.nut" type="client" />
+	<!-- Server side -->
+	<script src="server_ActionPanel.nut" type="server" />
+</server>

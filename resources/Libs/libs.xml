@@ -1,0 +1,44 @@
+<server>
+	<!--bpackets
+	<import src="bpackets/meta.xml"/>
+	<import src="sentry/sentry.xml"/>		
+	<import src="remoteerrortracker/index.xml"/>
+	<script src="sentry.nut" type="server" />	
+	-->
+	<!--Async-->
+    <script src="async/async.nut" type="shared" />
+    <script src="async/sleep.nut" type="shared" />
+	<!--Copy-->
+	<script src="copy.nut" type="shared" />
+	<!--Json-->
+	<script src="json/json.nut" type="shared" />
+	<module src="json/json.x64.so" type="server"/> 
+	<script src="string/string.nut" type="shared" />
+	<!--timer-->
+	<script src="timer/timer.nut" type="shared" />
+	<!--XML-->
+	<module src="xml/pugiXML.so" type="server"/> 
+	<!--sqLite-->
+	<module src="sqLite/SQLite.x64.so" type="server"/>
+	<script src="sqLite/sqLite.nut" type="server" />
+	<!--GUI-->
+	<import src="myMenu/myMenu.xml"/>
+	<script src="controls/controls.nut" type="client" />
+	<script src="camera/freecam.nut" type="client" />
+	<!--Packet-->
+    <script src="packet/packet.nut" type="shared" />
+	<!--Logi-->
+	<script src="log/log.nut" type="server" />
+	<!--Files<script src="file/file.nut" type="server" />-->
+	<!--Cell-->
+	<script src="cell/CellSystem.nut" type="shared" />
+	<!--utils-->
+	<script src="utils/utils.nut" type="shared" />
+	<!--sounds-->
+	<script src="sounds/client_Sounds.nut" type="client" />
+	<script src="animation/client_Animation.nut" type="client" />
+	<import src="math/math.xml"/>
+	<!--render-->
+	<script src="render/render.nut" type="client" />	
+	
+</server>

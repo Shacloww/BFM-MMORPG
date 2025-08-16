@@ -1,0 +1,4 @@
+<server>
+	<script src="client_RankingPanel.nut" type="client" />
+	<script src="server_RankingPanel.nut" type="server" />
+</server>

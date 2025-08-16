@@ -1,0 +1,29 @@
+<server>
+	<script src="AI/shared-scripts/base.nut" type="shared" />
+	<script src="AI/server-scripts/structure.nut" type="server" />
+	<script src="AI/shared-scripts/data.nut" type="shared" />
+	<script src="AI/shared-scripts/waypoints.nut" type="shared" />
+	<script src="AI/shared-scripts/waypoints.nut" type="shared" />
+	
+	<script src="Interact/shared-scripts/base.nut" type="shared" />
+	<script src="Interact/server-scripts/routine.nut" type="server" />
+	
+	<script src="AI/Waypaths.nut" type="shared" />
+	
+	<script src="../../database/Npc/Main_Npc.nut" type="shared" />
+	
+	<script src="AI/server-scripts/behaviour/return.nut" type="server" />
+	<script src="AI/server-scripts/behaviour/base.nut" type="server" />
+	
+	<script src="AI/server-scripts/npc.nut" type="server" />
+	<script src="AI/server-scripts/main.nut" type="server" />
+	<script src="AI/server-scripts/walking.nut" type="server" />
+	<script src="AI/server-scripts/fiting.nut" type="server" />
+	<script src="AI/server-scripts/summon.nut" type="server" />
+	
+	<script src="AI/client-scripts/main.nut" type="client" />
+	<script src="AI/client-scripts/fiting.nut" type="client" />
+
+	<import src="../../database/Npc/npc.xml" />
+	<import src="Interact/interact.xml" />
+</server>

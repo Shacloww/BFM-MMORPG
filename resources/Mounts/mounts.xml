@@ -1,0 +1,4 @@
+<server>
+	<script src="client_Mounts.nut" type="client" />
+	<script src="server_Mounts.nut" type="server" />
+</server>

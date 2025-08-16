@@ -1,0 +1,4 @@
+<server>
+	<script src="Enhancer.nut" type="shared" />
+	<script src="Main_Items.nut" type="shared" />
+</server>

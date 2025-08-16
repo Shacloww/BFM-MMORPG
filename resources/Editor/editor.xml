@@ -1,0 +1,4 @@
+<server>
+    <script src="server_Editor.nut" type="server" />
+    <script src="client_Editor.nut" type="client" />	
+</server>

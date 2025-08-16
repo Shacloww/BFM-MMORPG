@@ -1,0 +1,5 @@
+<server>
+	<script src="translate.nut" type="shared"/>
+    <script src="client_LoginPanel.nut" type="client"/>
+    <script src="server_LoginPanel.nut" type="server"/>
+</server>

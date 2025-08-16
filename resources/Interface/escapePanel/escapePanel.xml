@@ -1,0 +1,6 @@
+<server>
+    <script src="client_EscapePanel.nut" type="client"/>
+    <script src="server_EscapePanel.nut" type="server"/>
+</server>
+
+D

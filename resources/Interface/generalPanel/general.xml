@@ -1,0 +1,4 @@
+<server>
+	<script src="client_GeneralPanel.nut" type="client" />
+	<!--<script src="server_Help.nut" type="server" />-->
+</server>

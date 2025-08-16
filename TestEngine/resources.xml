@@ -1,0 +1,14 @@
+<server>
+	<!--Enums-->
+    <script src="../resources/enums.nut" type="shared" />
+	<import src="../resources/Libs/libs.xml" />
+    <script src="shared_Items.nut" type="shared" />
+    <script src="Utils.nut" type="shared" />
+	<!--Core-->
+    <script src="chat.nut" type="client" />
+    <script src="Main_Items.nut" type="shared" />
+    <script src="Enhancer.nut" type="shared" />
+    <script src="server_Main.nut" type="server" />
+    <script src="server_Bite.nut" type="server" />
+</server>
+

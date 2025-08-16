@@ -1,0 +1,3 @@
+<server>
+	<script src="client_Head.nut" type="client" />
+</server>

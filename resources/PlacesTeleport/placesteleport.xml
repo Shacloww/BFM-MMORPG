@@ -1,0 +1,4 @@
+<server>
+    <script src="client_PlacesTeleport.nut" type="client" />
+    <script src="server_PlacesTeleport.nut" type="server" />
+</server>

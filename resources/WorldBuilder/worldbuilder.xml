@@ -1,0 +1,4 @@
+<server>
+		<script src="server_WorldBuilder.nut" type="server" />
+		<script src="client_WorldBuilder.nut" type="client" />
+</server>

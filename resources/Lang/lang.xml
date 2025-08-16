@@ -1,0 +1,4 @@
+<server>
+	<!-- shared side -->
+	<script src="lang.nut" type="shared" />
+</server>

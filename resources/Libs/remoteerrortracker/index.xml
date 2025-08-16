@@ -1,0 +1,5 @@
+<server>
+	<script src="shared.nut" type="shared" />
+	<script src="client.nut" type="client" />
+	<script src="server.nut" type="server" />
+</server>

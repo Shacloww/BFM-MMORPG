@@ -1,0 +1,6 @@
+<server>
+	<script src="creatureAdd/server_creatureAdd.nut" type="server" />
+	<script src="creatureAdd/client_creatureAdd.nut" type="client" />
+	<script src="acp/acp.nut" type="server" />
+	<script src="acp/generate.nut" type="server" />
+</server>
